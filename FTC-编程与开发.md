@@ -7,5 +7,4 @@
 ## 关于FTC 编程
 FTC 隶属与FIRST系列机器人赛事，通过联盟制来完成一轮一轮比赛。在比赛中，队员将控制自己设计并制造的机器人完成特定的任务。FTC的控制系统由一个Hub和两部手机组成。两台手机由WIFI-DIRECT 形式互联，一台手机接至控制手柄，用于发送手柄操作数据，第二台手机会被安装在机器人上，用于接收从第一台手机发送的操作数据进行解析，发送至Control Hub驱动机器人的各个部件。(详见下图）
 
-![FTC 控制系统](https://www.studyabc.net/pictures/control.jpg)
-
+[FTC 控制系统](https://www.studyabc.net/pictures/control.jpg)
