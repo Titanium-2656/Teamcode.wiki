@@ -9,5 +9,5 @@ FTC 隶属与FIRST系列机器人赛事，通过联盟制来完成一轮一轮�
 
 
 
-![FTC 控制系统](https://raw.githubusercontent.com/wiki/Titanium2656/Teamcode/control.jpg)
+![FTC 控制系统](https://raw.githubusercontent.com/wiki/Titanium2656/Teamcode/images/control.jpg)
 
