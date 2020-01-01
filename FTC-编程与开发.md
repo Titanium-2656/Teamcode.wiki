@@ -9,4 +9,13 @@ FTC 隶属与FIRST系列机器人赛事，通过联盟制来完成一轮一轮�
 
 [FTC 控制系统](https://www.studyabc.net/pictures/control.jpg)
 
+## FTC 编程工具的选择
+FTC 的编程工具有三种；Blocks，OnBot Java 和 Android Studio。其中Blocks为图形化编程（类似Scratch），剩下两种为文字编程。
+
+难度等级为：Blocks < Onbot Java < Android Studio
+
+
+
+
+
 
